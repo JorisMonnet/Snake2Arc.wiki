@@ -15,5 +15,5 @@ Specifications :
 - Créer un menu
 - Créer un tableau des scores
 
-**Objectif Facultatif : **
+**Objectif Facultatif :**
 - Créer une musique
