@@ -9,10 +9,10 @@ Specifications :
 - Créer des objets qui apparaissent aléatoirement sur le plateau et qui peuvent être manger par le serpent
 - Créer la mort du serpent quand il se mord la queue
 - Créer un mode deux joueurs avec deux serpents
+- Créer un menu
 
 **Objectifs Secondaires :**
 - Plus d’objets
-- Créer un menu
 - Créer un tableau des scores
 
 **Objectif Facultatif :**
