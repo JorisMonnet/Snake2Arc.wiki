@@ -23,6 +23,10 @@ Une des solutions pour quitter le jeu est de cliquer sur le bouton "Quit", l'aut
 
 ### Page de jeu
 
+Le page de jeu se présente comme cela : 
+
+[[data/game.PNG]]
+
 ### Menu Option
 
 Le menu option se présente comme cela : 
