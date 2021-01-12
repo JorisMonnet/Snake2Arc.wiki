@@ -5,5 +5,6 @@
 ## Etape 2 : Décompresser le fichier dans le lieux d'installation/stockage, 
 
 On se retrouve alors dans cette situation : 
+
 [[data/struct_folder.PNG]]
 
