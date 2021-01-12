@@ -101,3 +101,10 @@ Afin de quitter vers le menu principal, il suffit de cliquer sur le bouton "Leav
 Le menu leaderboard se présente comme cela :
 
 [[data/leaderBoard.PNG]]
+
+
+### Game Over
+
+La page game over se présente comme cela :
+
+[[data/gameOver.PNG]]
