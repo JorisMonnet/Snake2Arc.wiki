@@ -1,3 +1,9 @@
 # Voici comment installer Snake2Arc
 
 ## Etape 1  : Télécharger [ce fichier](https://github.com/JorisMonnet/Snake2Arc/raw/main/Snake2Arc/deploy/Snake2Arc.zip)
+
+## Etape 2 : Décompresser le fichier dans le lieux d'installation/stockage, 
+
+On se retrouve alors dans cette situation : 
+[[data/struct_folder.PNG]]
+
