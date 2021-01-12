@@ -1,1 +1,1 @@
-Réalisé par @jorismonnet et @adrienpaysant
+Réalisé par [jorismonnet](https://github.com/JorisMonnet) et [adrienpaysant](https://github.com/adrienpaysant)
