@@ -27,6 +27,12 @@ Le page de jeu se présente comme cela :
 
 [[data/game.PNG]]
 
+#### Item du jeu 
+##### Nourriture
+##### Poison
+##### Boost/Ralentisseur
+
+
 ### Menu Option
 
 Le menu option se présente comme cela : 
