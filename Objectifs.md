@@ -1,17 +1,17 @@
-Specifications :
+Specifications : 
 
-Objectifs principaux :
+**Objectifs principaux :**
 
-Créer un plateau de jeu simple
-Créer un serpent qui se déplace sur le plateau suivant 4 directions
-Créer des objets qui apparaissent aléatoirement sur le plateau et qui peuvent être manger par le serpent
-Créer la mort du serpent quand il se mord la queue
-Créer un mode deux joueurs avec deux serpents
-Créer un menu
-Objectifs Secondaires :
+- Créer un plateau de jeu simple
+- Créer un serpent qui se déplace sur le plateau suivant 4 directions
+- Créer des objets qui apparaissent aléatoirement sur le plateau et qui peuvent être manger par le serpent
+- Créer la mort du serpent quand il se mord la queue
+- Créer un mode deux joueurs avec deux serpents
+- Créer un menu
 
-Plus d’objets
-Créer un tableau des scores
-Objectif Facultatif :
+**Objectifs Secondaires :**
+- Plus d’objets
+- Créer un tableau des scores
 
-Créer une musique
+**Objectif Facultatif :**
+- Créer une musique
