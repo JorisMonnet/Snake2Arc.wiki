@@ -41,6 +41,11 @@ Le menu option se présente comme cela :
 
 [[data/option.PNG]]
 #### Choix de la difficulté
+
+Il y a trois niveaux de difficultés (Facile, Moyen et difficile). 
+
+Afin de changer le niveau de difficulté il suffit de faire translater horizontalement le slider vers l'une des trois positions.
+
 #### Choix expérience musicale
 #### Retour au menu principal
 
