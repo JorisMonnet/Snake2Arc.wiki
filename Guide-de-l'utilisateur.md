@@ -47,7 +47,16 @@ Il y a trois niveaux de difficultés (Facile, Moyen et difficile).
 Afin de changer le niveau de difficulté il suffit de faire translater horizontalement le slider vers l'une des trois positions.
 
 #### Choix expérience musicale
+
+Le choix est librement laissé à l'utilisateur de profiter ou non d'un environnement musical durant ses parties de jeu.
+
+Pour activer ou désactiver la musique, il faut cocher ou décocher la case "music". 
+
+NB : le menu option est accessible uniquement depuis le menu principal.
+
 #### Retour au menu principal
+
+Pour retourner au menu principal depuis le menu option, il faut cliquer sur le bouton "Back to Main".
 
 ### Menu Pause
 
