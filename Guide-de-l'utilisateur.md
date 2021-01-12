@@ -59,6 +59,8 @@ la seconde est de cliquer sur le bouton "Resume".
 
 #### Quitter vers le menu principal
 
+Afin de quitter vers le menu principal, il suffit de cliquer sur le bouton "Leave".
+
 ### Menu Leaderboard
 
 Le menu leaderboard se présente comme cela :
