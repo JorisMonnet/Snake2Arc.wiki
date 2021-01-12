@@ -6,10 +6,22 @@ Le menu principal se présente comme cela :
 
 [[data/main.PNG]]
 #### Lancer une partie
+
+Deux choix s'offrent à l'utilisateur, le premier est de jouer tout seul, le second avec un ami.
+
 ##### Lancer une partie à 1 joueur
+
+Le bouton "Play Solo" permet de lancer la partie à un joueur.
+
 ##### Lancer une partie à 2 joueurs
+
+Le bouton "Play Double" permet de lancer la partie à deux joueurs.
+
 #### Quitter le jeu
  
+
+### Page de jeu
+
 ### Menu Option
 
 Le menu option se présente comme cela : 
