@@ -103,8 +103,12 @@ Le menu leaderboard se présente comme cela :
 [[data/leaderBoard.PNG]]
 
 
+TODO JORIS
+
 ### Game Over
 
 La page game over se présente comme cela :
 
 [[data/gameOver.PNG]]
+
+TODO JORIS
