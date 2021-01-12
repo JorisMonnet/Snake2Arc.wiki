@@ -27,14 +27,57 @@ Le page de jeu se présente comme cela :
 
 [[data/game.PNG]]
 
+#### Item du jeu
+
+Il existe différents items dans le jeu, chacun ayant un but bien définit.
+ 
+##### Nourriture
+
+La nourriture (en rouge dans le jeu) permet d'agrandir la taille de son serpent.
+
+##### Poison
+
+Le poison (en jaune) est un piège qui retire deux unité de longueur au serpent qui mange ce poison.
+
+NB : Un serpent qui n'a que sa tête est déjà mort ! 
+
+##### Boost/Ralentisseur
+
+Les items bleus sont soit des accélérateurs de serpent soit des ralentisseurs.
+
+##### Serpent(s)
+
+Les serpents sont de couleurs différentes :  violet pour le joueur 1 et vert pour le joueur 2.
+
+### Affichage des/du score(s)
+
+L'affichage des scores est adaptés au nombre de joueur.
+
+Notons également qu'une signalétique est mise en place dans le tableau des scores quand le jeu est en pause.
+
+
 ### Menu Option
 
 Le menu option se présente comme cela : 
 
 [[data/option.PNG]]
 #### Choix de la difficulté
+
+Il y a trois niveaux de difficultés (Facile, Moyen et difficile). 
+
+Afin de changer le niveau de difficulté il suffit de faire translater horizontalement le slider vers l'une des trois positions.
+
 #### Choix expérience musicale
+
+Le choix est librement laissé à l'utilisateur de profiter ou non d'un environnement musical durant ses parties de jeu.
+
+Pour activer ou désactiver la musique, il faut cocher ou décocher la case "music". 
+
+NB : le menu option est accessible uniquement depuis le menu principal.
+
 #### Retour au menu principal
+
+Pour retourner au menu principal depuis le menu option, il faut cliquer sur le bouton "Back to Main".
 
 ### Menu Pause
 
@@ -51,8 +94,17 @@ la seconde est de cliquer sur le bouton "Resume".
 
 #### Quitter vers le menu principal
 
+Afin de quitter vers le menu principal, il suffit de cliquer sur le bouton "Leave".
+
 ### Menu Leaderboard
 
 Le menu leaderboard se présente comme cela :
 
 [[data/leaderBoard.PNG]]
+
+
+### Game Over
+
+La page game over se présente comme cela :
+
+[[data/gameOver.PNG]]
