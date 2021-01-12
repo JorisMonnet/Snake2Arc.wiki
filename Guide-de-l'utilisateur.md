@@ -19,6 +19,7 @@ Le bouton "Play Double" permet de lancer la partie à deux joueurs.
 
 #### Quitter le jeu
  
+Une des solutions pour quitter le jeu est de cliquer sur le bouton "Quit", l'autre est de fermer la fenêtre en cliquant sur la croix.
 
 ### Page de jeu
 
