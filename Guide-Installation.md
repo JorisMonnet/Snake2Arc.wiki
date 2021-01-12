@@ -8,3 +8,7 @@ On se retrouve alors dans cette situation :
 
 [[data/struct_folder.PNG]]
 
+## Etape 3 : Ouvrir le dossier
+
+[[data/open_folder.PNG]]
+
