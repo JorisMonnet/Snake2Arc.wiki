@@ -1,15 +1,58 @@
 # Guide d'utilisation (pour installer le jeu regardez [ici](https://github.com/JorisMonnet/Snake2Arc/wiki/Guide-Installation))
 ## Fonctionnalités
 ### Menu Principal
+
+Le menu principal se présente comme cela : 
+
 [[data/main.PNG]]
 #### Lancer une partie
+
+Deux choix s'offrent à l'utilisateur, le premier est de jouer tout seul, le second avec un ami.
+
 ##### Lancer une partie à 1 joueur
+
+Le bouton "Play Solo" permet de lancer la partie à un joueur.
+
 ##### Lancer une partie à 2 joueurs
+
+Le bouton "Play Double" permet de lancer la partie à deux joueurs.
+
+#### Quitter le jeu
  
+Une des solutions pour quitter le jeu est de cliquer sur le bouton "Quit", l'autre est de fermer la fenêtre en cliquant sur la croix.
+
+### Page de jeu
+
+Le page de jeu se présente comme cela : 
+
+[[data/game.PNG]]
+
 ### Menu Option
+
+Le menu option se présente comme cela : 
+
 [[data/option.PNG]]
 #### Choix de la difficulté
 #### Choix expérience musicale
+#### Retour au menu principal
+
+### Menu Pause
+
+Le menu pause présente comme cela : 
+
+[[data/pause.PNG]]
+#### Revenir à la partie en cours
+
+Afin de revenir à la partir en cours de jeu l'utilisateur à deux options.
+
+La première est d'appuyer sur "Echap", 
+
+la seconde est de cliquer sur le bouton "Resume".
+
+#### Quitter vers le menu principal
 
 ### Menu Leaderboard
+
+Le menu leaderboard se présente comme cela :
+
 [[data/leaderBoard.PNG]]
