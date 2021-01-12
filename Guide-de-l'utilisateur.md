@@ -27,13 +27,34 @@ Le page de jeu se présente comme cela :
 
 [[data/game.PNG]]
 
-#### Item du jeu 
+#### Item du jeu
+
+Il existe différents items dans le jeu, chacun ayant un but bien définit.
+ 
 ##### Nourriture
+
+La nourriture (en rouge dans le jeu) permet d'agrandir la taille de son serpent.
+
 ##### Poison
+
+Le poison (en jaune) est un piège qui retire deux unité de longueur au serpent qui mange ce poison.
+
+NB : Un serpent qui n'a que sa tête est déjà mort ! 
+
 ##### Boost/Ralentisseur
+
+Les items bleus sont soit des accélérateurs de serpent soit des ralentisseurs.
+
 ##### Serpent(s)
 
+Les serpents sont de couleurs différentes :  violet pour le joueur 1 et vert pour le joueur 2.
+
 ### Affichage des/du score(s)
+
+L'affichage des scores est adaptés au nombre de joueur.
+
+Notons également qu'une signalétique est mise en place dans le tableau des scores quand le jeu est en pause.
+
 
 ### Menu Option
 
