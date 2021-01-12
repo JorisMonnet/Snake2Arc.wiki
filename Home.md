@@ -1,2 +1,8 @@
-Welcome to the Snake2Arc wiki!
+# Bienvenue sur le wiki de Snake2Arc !
 
+Snake2Arc est un projet réalisé en C#/WPF dans le cadre du cours .NET (3ème année) du cursus de Bachelor filière DLM à la [He-Arc Neuchâtel](https://www.he-arc.ch/ingenierie/bachelor-informatique-systemes-communication).
+
+## Pour en apprendre plus sur le projet, nous vous invitons à consulter ces pages : 
+
+ - [les objectifs du projet ;](https://github.com/JorisMonnet/Snake2Arc/wiki/Objectifs)
+ - [le guide de l'utilisateur](https://github.com/JorisMonnet/Snake2Arc/wiki/Guide-de-l'utilisateur)
