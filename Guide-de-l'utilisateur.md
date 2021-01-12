@@ -31,7 +31,9 @@ Le page de jeu se présente comme cela :
 ##### Nourriture
 ##### Poison
 ##### Boost/Ralentisseur
+##### Serpent(s)
 
+### Affichage des/du score(s)
 
 ### Menu Option
 
