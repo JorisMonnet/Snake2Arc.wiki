@@ -38,6 +38,13 @@ Le menu pause présente comme cela :
 
 [[data/pause.PNG]]
 #### Revenir à la partie en cours
+
+Afin de revenir à la partir en cours de jeu l'utilisateur à deux options.
+
+La première est d'appuyer sur "Echap", 
+
+la seconde est de cliquer sur le bouton "Resume".
+
 #### Quitter vers le menu principal
 
 ### Menu Leaderboard
