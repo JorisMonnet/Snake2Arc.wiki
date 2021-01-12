@@ -6,5 +6,5 @@ Le but de ce projet est de réaliser un jeu sur un modèle de snake en donnant l
 
 ## Pour en apprendre plus sur le projet, nous vous invitons à consulter ces pages : 
 
- - [les objectifs du projet ;](https://github.com/JorisMonnet/Snake2Arc/wiki/Objectifs)
- - [le guide de l'utilisateur](https://github.com/JorisMonnet/Snake2Arc/wiki/Guide-de-l'utilisateur).
+ - [Les objectifs du projet](https://github.com/JorisMonnet/Snake2Arc/wiki/Objectifs)
+ - [Le guide de l'utilisateur](https://github.com/JorisMonnet/Snake2Arc/wiki/Guide-de-l'utilisateur).
