@@ -12,3 +12,6 @@ On se retrouve alors dans cette situation :
 
 [[data/open_folder.PNG]]
 
+## Etape 4 : Lancer le jeu ou créer un raccourci vers votre destination favorite !
+
+## Etape 4 bis :  Profiter du jeu ! 
