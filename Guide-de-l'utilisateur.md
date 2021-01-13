@@ -119,7 +119,7 @@ Afin de quitter vers le menu principal, il suffit de cliquer sur le bouton "Leav
 
 Le menu leaderboard se présente comme cela :
 
-[[data/LeaderBoard.PNG]]
+[[data/Leaderboard.PNG]]
 
 
 Il s'agit des 5 meilleurs joueurs (en solo).
