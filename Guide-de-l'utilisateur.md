@@ -72,6 +72,9 @@ Le menu option se présente comme cela :
 
 [[data/option.PNG]]
 
+Il permet d'activer ou de desactiver la musique ou de choisir parmi un des 4 niveaux de difficultés.
+
+Plus le niveau est dur, plus le serpent sera gros et ainsi le plateau petit.
 
 #### Choix de la difficulté
 
