@@ -91,6 +91,7 @@ Pour activer ou désactiver la musique, il faut cocher ou décocher la case "mus
 
 NB : le menu option est accessible uniquement depuis le menu principal.
 
+Timelapse de la composition musicale : https://youtu.be/me9tmT0KRHs 
 
 #### Retour au menu principal
 
