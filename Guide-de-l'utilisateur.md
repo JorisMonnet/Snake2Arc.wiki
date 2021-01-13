@@ -29,7 +29,7 @@ Une des solutions pour quitter le jeu est de cliquer sur le bouton "Quit", l'aut
 
 Le page de jeu se présente comme cela : 
 
-[[data/game.PNG.PNG]]
+[[data/game.PNG]]
 
 
 #### Item du jeu
