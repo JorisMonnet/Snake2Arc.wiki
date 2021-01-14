@@ -14,11 +14,13 @@ Deux choix s'offrent à l'utilisateur, le premier est de jouer tout seul, le sec
 
 Le bouton "Play Solo" permet de lancer la partie à un joueur.
 
+Commandes : flèches directionelles + echap pour la pause
 
 ##### Lancer une partie à 2 joueurs
 
 Le bouton "Play Double" permet de lancer la partie à deux joueurs.
 
+Commandes  : fleches directionelles + ZQSD + echap pour la pause
 
 #### Quitter le jeu
  
